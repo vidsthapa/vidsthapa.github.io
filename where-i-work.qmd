@@ -25,10 +25,22 @@ My research spans a coastal city in the southern United States and the mountains
   ];
 
   const map = L.map("map", { scrollWheelZoom: false }).setView([25, -10], 2);
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
-    attribution: '&copy; OpenStreetMap contributors &copy; CARTO',
+
+  const dark = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
+    attribution: "Tiles &copy; Esri",
+    maxZoom: 16
+  });
+  const satellite = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", {
+    attribution: "Imagery &copy; Esri, Maxar, Earthstar Geographics",
     maxZoom: 18
-  }).addTo(map);
+  });
+  const street = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    attribution: "&copy; OpenStreetMap contributors",
+    maxZoom: 18
+  });
+
+  dark.addTo(map);
+  L.control.layers({ "Dark": dark, "Satellite": satellite, "Street map": street }).addTo(map);
 
   const gold = { radius: 8, color: "#FFFFFF", weight: 1.5, fillColor: "#D19A3D", fillOpacity: 0.95 };
   const points = sites.map(s => {
