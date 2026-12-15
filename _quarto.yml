@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - google98b6eddbad420120.html
 
 website:
   title: "Vidyaman Thapa"
