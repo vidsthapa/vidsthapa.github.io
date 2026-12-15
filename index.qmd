@@ -1,0 +1,136 @@
+---
+pagetitle: "Vidyaman Thapa | Conservation biologist"
+---
+
+::: {.hero .column-screen}
+::: hero-inner
+[People and wildlife, side by side]{.hero-title}
+
+[Conservation biologist studying urban mammals in New Orleans and people and wildlife in the Nepal Himalaya.]{.hero-sub}
+
+[Explore my research →](research.qmd){.btn-blue}
+[View publications →](publications.qmd){.btn-gold}
+:::
+:::
+
+::: {.content-wrap .column-page}
+
+::: profile
+
+::: profile-side
+![](images/profile.jpg){.profile-photo fig-alt="Vidyaman Thapa"}
+
+::: profile-links
+[<i class="bi bi-envelope"></i> Email](mailto:vthapa1@lsuneworleans.edu)
+[<i class="bi bi-mortarboard"></i> Google Scholar](https://scholar.google.com/citations?user=wiKU75cAAAAJ&hl=en)
+[<i class="bi bi-person-badge"></i> ORCID](https://orcid.org/0000-0001-8728-5691)
+[<i class="bi bi-journal-text"></i> ResearchGate](https://www.researchgate.net/profile/Vidyaman-Thapa)
+[<i class="bi bi-linkedin"></i> LinkedIn](https://www.linkedin.com/in/vidsthapa/)
+[<i class="bi bi-github"></i> GitHub](https://github.com/vidsthapa)
+:::
+:::
+
+::: profile-main
+## Vidyaman Thapa
+
+[PhD student, Integrative Biology · Department of Biological Sciences · LSU New Orleans]{.role}
+
+I am a conservation biologist. I study how ecological and social factors shape wildlife communities where people and animals live close together.
+
+My PhD research focuses on urban mammals in Greater New Orleans. I use camera traps, GIS, occupancy models and household surveys to understand which mammals live in the city, where they occur, and how residents feel about them. This work is part of the Urban Wildlife Information Network (UWIN) and is carried out with the Audubon Nature Institute. I work in the Anthony Lab with Dr. Nicola Anthony.
+
+Before my PhD, I worked for many years in Nepal. I studied small wild cats, snow leopards, Himalayan rangelands and human–wildlife conflict, and I led community-based conservation projects in my home district of Humla.
+
+::: two-col
+::: {}
+#### Education
+
+- **PhD, Integrative Biology**, LSU New Orleans (2024–present)
+- **Graduate Certificate, GIS**, LSU New Orleans (2025–2027)
+- **MSc, Natural Resources and Development**, Nepal Open University (2024)
+- **BSc, Forestry**, Institute of Forestry, Tribhuvan University (2020)
+:::
+
+::: {}
+#### Interests
+
+- Urban ecology and urban mammals
+- Human–wildlife conflict and coexistence
+- Community-based conservation
+- Quantitative ecology and camera trapping
+- Small wild cats of South Asia
+:::
+:::
+:::
+
+:::
+
+## Research topics
+
+::: cards
+
+::: card-r
+![](images/poster-award.jpg){fig-alt="Vidyaman presenting urban wildlife research"}
+
+::: card-body
+### Urban mammals in New Orleans
+Camera traps and occupancy models show how tree canopy, urbanization and people shape mammal communities across Greater New Orleans.
+
+[Learn more →](research.qmd#urban-mammals-in-greater-new-orleans){.more}
+:::
+:::
+
+::: card-r
+![](images/village-banner.jpg){fig-alt="Village on a hillside in Humla, Nepal"}
+
+::: card-body
+### People and wildlife in the Himalaya
+Human–wildlife conflict and community-based conservation in Lower Humla, one of Nepal's most remote districts.
+
+[Learn more →](research.qmd#people-and-wildlife-in-the-himalaya){.more}
+:::
+:::
+
+::: card-r
+![](images/field-red.jpg){fig-alt="Vidyaman in the field with a camera"}
+
+::: card-body
+### Small wild cats and mammals of Nepal
+Camera-trap studies of mammal diversity and activity in the mid-hills, and conservation of the rusty-spotted cat.
+
+[Learn more →](research.qmd#small-wild-cats-and-mammals-of-nepal){.more}
+:::
+:::
+
+:::
+
+## Recent news
+
+::: news-list
+- [Dec 2026]{.tag} Oral presentation on urban mammal richness, diversity and occupancy at the Audubon Nature Institute–LSU New Orleans Sustainable Wildlife Research Symposium.
+- [Nov 2026]{.tag} Oral presentation at the 33rd Annual Conference of The Wildlife Society, Des Moines, Iowa.
+- [Oct 2026]{.tag} Travel grant and oral presentation at the 53rd Southeastern Population Ecology and Evolutionary Genetics (SEPEEG) Meeting, Alabama.
+- [Apr 2026]{.tag} Won the Student Poster Competition at the 38th Annual Louisiana Remote Sensing and GIS Workshop.
+- [2026]{.tag} Paper on mammal diversity and activity patterns in the mid-hills of Nepal accepted in *Wildlife Letters*.
+- [Jun 2025]{.tag} Our record of the northernmost Eurasian otter in Nepal was covered by [Mongabay](https://news.mongabay.com/2025/06/in-nepal-northernmost-sighting-of-eurasian-otter-raises-hope-concerns/).
+:::
+
+## Selected publications
+
+::: pub-list
+**Thapa, V.**, Bhandari, B., Shakya, S., Lama, L.D., Puri, G., Lama, G., & Neupane, D. (2026). Assessment of mammalian diversity and activity patterns in the mid-hills of Nepal. *Wildlife Letters*. [Accepted]{.tag}
+
+Bhandari, B., **Thapa, V.**, Mahatara, P., et al. (2026). Surviving in a changing world: A systematic review of research trends and threats to the mysterious rusty-spotted cat. *Mammal Research*. [DOI](https://doi.org/10.1007/s13364-025-00834-w)
+
+**Thapa, V.**, & Lama, R.P. (2025). Artisanal fishing bycatch confirms the northernmost distribution of Eurasian otters in Nepal. *IUCN Otter Specialist Group Bulletin*, 42(2). [Link](https://iucnosgbull.org/Volume42/Thapa_Lama_2025.html)
+:::
+
+[View all publications →](publications.qmd){.btn-blue}
+
+## Partners and collaborators
+
+[Urban Wildlife Information Network (UWIN) · Audubon Nature Institute · Sankofa Community Development Corporation · New Orleans City Park · New Orleans Nature Center · The Rufford Foundation · Rusty-spotted Cat Working Group · Third Pole Conservancy]{.muted}
+
+<br>
+
+:::

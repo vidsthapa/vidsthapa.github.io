@@ -1,0 +1,59 @@
+---
+pagetitle: "Publications | Vidyaman Thapa"
+---
+
+::: {.content-wrap .column-page}
+
+# Publications
+
+[See also my [Google Scholar](https://scholar.google.com/citations?user=wiKU75cAAAAJ&hl=en) and [ORCID](https://orcid.org/0000-0001-8728-5691) profiles.]{.muted}
+
+## Peer-reviewed journal articles
+
+::: pub-list
+**Thapa, V.**, Bhandari, B., Shakya, S., Lama, L.D., Puri, G., Lama, G., & Neupane, D. (2026). Assessment of mammalian diversity and activity patterns in the mid-hills of Nepal. *Wildlife Letters*. [Accepted]{.tag}
+
+Bhandari, B., **Thapa, V.**, Mahatara, P., et al. (2026). Surviving in a changing world: A systematic review of research trends and threats to the mysterious rusty-spotted cat. *Mammal Research*. [DOI](https://doi.org/10.1007/s13364-025-00834-w)
+
+**Thapa, V.**, & Lama, R.P. (2025). Artisanal fishing bycatch confirms the northernmost distribution of Eurasian otters in Nepal. *IUCN Otter Specialist Group Bulletin*, 42(2). [Link](https://iucnosgbull.org/Volume42/Thapa_Lama_2025.html)
+:::
+
+## Manuscripts in review
+
+::: pub-list
+**Thapa, V.**, Lama, R.P., & Alston, J. (2026). Socio-ecological dimensions of human–wildlife conflict in a remote Himalayan landscape: Evidence from Lower Humla, Nepal. *Journal for Nature Conservation*. [In review]{.tag .tag-blue}
+
+Shahi, K., Bhandari, B., **Thapa, V.**, Siry, J., Rai, R., & Khanal, G. (2026). Risk exposure and prior knowledge influence livestock owners' willingness to pay for a community-managed livestock insurance scheme. *Oryx*. [In review]{.tag .tag-blue}
+:::
+
+## Conference presentations
+
+::: pub-list
+**Thapa, V.**, Whitfield, S., Murray, M., Claramunt, S., & Anthony, N.M. (2026). Urban mammal species richness, diversity and occupancy in Greater New Orleans. Oral presentation, Audubon Nature Institute–LSU New Orleans Sustainable Wildlife Research Symposium, New Orleans, Louisiana.
+
+**Thapa, V.**, Whitfield, S., Murray, M., Claramunt, S., & Anthony, N.M. (2026). What shapes urban mammal species richness in Greater New Orleans? Oral presentation, 33rd Annual Conference of The Wildlife Society, Des Moines, Iowa.
+
+**Thapa, V.**, Whitfield, S., Murray, M., Claramunt, S., & Anthony, N.M. (2026). Tree canopy drives the urban mammal species richness in Greater New Orleans. Oral presentation, 53rd Southeastern Population Ecology and Evolutionary Genetics (SEPEEG) Meeting, Columbiana, Alabama.
+
+**Thapa, V.** (2026). Urbanization gradients shape mammalian species richness in a coastal city. UNO–Audubon Nature Institute Sustainable Wildlife Research Symposium, New Orleans, Louisiana.
+
+**Thapa, V.** (2025). Wildlife in the mid-hills: Mammalian diversity, activity pattern, and conservation challenges in the Madane Protected Forest of western Nepal. 11th Graduate Conference, Nepal Academy of Science and Technology, Kathmandu.
+:::
+
+## Technical reports
+
+::: pub-list
+**Thapa, V.** (2025). *Promoting Community-Based Conservation Efforts in Lower Humla, Nepal.* Final report, The Rufford Foundation, UK. [Link](https://www.rufford.org/projects/vidyaman-thapa/promoting-community-based-conservation-efforts-lower-humla-nepal/)
+
+**Thapa, V.** (2023). *Empowering Local People for Biodiversity and Wildlife Conservation in Lower Humla District, Nepal.* Final report, The Rufford Foundation, UK. [Link](https://www.rufford.org/projects/vidyaman-thapa/empowering-local-people-biodiversity-wildlife-conservation-lower-humla-district-nepal/)
+:::
+
+## Popular writing
+
+::: pub-list
+**Thapa, V.** (2018, April 18). Curb wildlife trade. *My República*. [Link](https://myrepublica.nagariknetwork.com/news/curb-wildlife-trade)
+:::
+
+<br>
+
+:::

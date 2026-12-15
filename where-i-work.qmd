@@ -1,0 +1,45 @@
+---
+pagetitle: "Where I work | Vidyaman Thapa"
+---
+
+::: {.content-wrap .column-page}
+
+# Where I work
+
+My research spans a coastal city in the southern United States and the mountains and hills of western Nepal. Click a marker to read about the work there. [Locations are approximate.]{.muted}
+
+```{=html}
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<div id="map"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+  // Each site: name, latitude, longitude, short description.
+  // To add a site, copy one line and change the values.
+  const sites = [
+    ["Greater New Orleans, Louisiana, USA", 29.95, -90.07, "PhD research: urban mammals, camera traps and a household survey (2024–present)."],
+    ["Lower Humla, Karnali, Nepal", 29.78, 81.68, "Human–wildlife conflict and community-based conservation (Rufford Foundation, 2022–present)."],
+    ["Madane Protected Forest, Gulmi, Nepal", 28.05, 83.28, "MSc research: small wild cats, mammal diversity and activity patterns."],
+    ["Banke-Bardiya Forest Complex, Nepal", 28.30, 81.55, "Rusty-spotted cat conservation (2023)."],
+    ["Upper Mustang, Annapurna Conservation Area, Nepal", 29.10, 83.90, "BSc research on Himalayan rangelands; snow leopard surveys (2019–2020)."],
+    ["Manang, Annapurna Conservation Area, Nepal", 28.67, 84.02, "Snow leopard survey and livestock conflict research (2018)."]
+  ];
+
+  const map = L.map("map", { scrollWheelZoom: false }).setView([25, -10], 2);
+  L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
+    attribution: '&copy; OpenStreetMap contributors &copy; CARTO',
+    maxZoom: 18
+  }).addTo(map);
+
+  const gold = { radius: 8, color: "#FFFFFF", weight: 1.5, fillColor: "#D19A3D", fillOpacity: 0.95 };
+  const points = sites.map(s => {
+    L.circleMarker([s[1], s[2]], gold).addTo(map)
+      .bindPopup("<b>" + s[0] + "</b><br>" + s[3]);
+    return [s[1], s[2]];
+  });
+  map.fitBounds(points, { padding: [40, 40] });
+</script>
+```
+
+<br>
+
+:::

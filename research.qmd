@@ -1,0 +1,79 @@
+---
+pagetitle: "Research | Vidyaman Thapa"
+---
+
+::: {.page-banner .column-screen style="background-image: linear-gradient(to bottom, rgba(14,22,40,0.1), rgba(14,22,40,0.85)), url('images/village-banner.jpg');"}
+::: {.content-wrap .column-page}
+[Research topics]{.banner-title}
+:::
+:::
+
+::: {.content-wrap .column-page}
+
+My research connects ecology with people. I ask which wildlife lives in human-dominated landscapes, what shapes where it occurs, and how local communities experience and support wildlife. I work in two very different places: the coastal city of New Orleans and the mountains of western Nepal.
+
+## Urban mammals in Greater New Orleans
+
+[PhD dissertation · 2024–present]{.tag .tag-blue}
+
+My dissertation is titled *Integrating Ecological and Human Dimensions of Urban Mammals Across Coastal Cities, USA*. I use a network of camera traps across Greater New Orleans to measure mammal species richness, diversity and occupancy along gradients of urbanization, tree canopy and human activity. A second part of the project is a household survey of residents. It asks how people feel about urban wildlife such as coyotes and raccoons, and what shapes their tolerance.
+
+Early results show that tree canopy is a strong driver of urban mammal species richness in the city. This work is part of the Urban Wildlife Information Network (UWIN) and is carried out with the Audubon Nature Institute. Local partners include Sankofa Community Development Corporation, New Orleans City Park and the New Orleans Nature Center.
+
+[Advisor: Dr. Nicola M. Anthony · Committee: Drs. Steven Whitfield, Santiago Claramunt and Maureen Murray]{.muted}
+
+## People and wildlife in the Himalaya
+
+[Lower Humla, Nepal · 2021–present]{.tag .tag-blue}
+
+Humla is one of the most remote districts in Nepal, and it is my home. Here, farmers lose crops and livestock to wildlife, and wildlife faces pressure from hunting, grazing and habitat loss. I study the social and ecological factors behind human–wildlife conflict in Lower Humla and work with communities on practical conservation.
+
+With two grants from The Rufford Foundation, I led projects that trained local people in biodiversity monitoring, supported eco-clubs and conservation dramas in schools, and worked with community forest user groups. I also directed the documentary *The Story of Humla: Nature, Culture, and Conservation* (2025). Related work includes the northernmost record of the Eurasian otter in Nepal and a study of livestock owners' willingness to pay for community-managed livestock insurance.
+
+## Small wild cats and mammals of Nepal
+
+[2018–2024]{.tag .tag-blue}
+
+For my MSc, I studied the diversity and distribution of small wild cats in Madane Protected Forest, Gulmi District, using camera traps. This work also described the wider mammal community and its daily activity patterns in Nepal's mid-hills. I am a conservation partner of the Rusty-spotted Cat Working Group, and I led rusty-spotted cat conservation work in the Banke-Bardiya Forest Complex with support from the Mohamed bin Zayed Species Conservation Fund and the Big Cat Rescue Matching Fund.
+
+## Himalayan rangelands and snow leopards
+
+[2018–2020]{.tag .tag-blue}
+
+My BSc research assessed the ecological condition of Himalayan rangelands across seasons in Upper Mustang, Annapurna Conservation Area. I also worked as a research assistant on snow leopard surveys in Manang and Mustang, which studied conflict between snow leopards and livestock herders.
+
+## Research grants
+
+::: pub-list
+**2024** · The Rufford Foundation, 2nd Small Grant: *Promoting Community-Based Conservation Efforts in Lower Humla, Nepal* (Project Leader). [Project page](https://www.rufford.org/projects/vidyaman-thapa/promoting-community-based-conservation-efforts-lower-humla-nepal/)
+
+**2023** · Mohamed bin Zayed Species Conservation Fund: *Rusty-spotted Cat Conservation in Banke-Bardiya Forest Complex, Nepal* (PI). [Project page](https://rustyspottedcatwg.org/conservation-of-rusty-spotted-cat-in-banke-bardiya-forest-complex-west-nepal/)
+
+**2023** · Big Cat Rescue Matching Fund: *Rusty-spotted Cat Conservation in Banke-Bardiya Forest Complex, Nepal* (PI)
+
+**2023** · WWF Nepal / USAID Student Research Grant: *Diversity and Distribution of Small Wild Cats in Madane Protected Forest, Gulmi, Nepal*
+
+**2022** · The Rufford Foundation, 1st Small Grant: *Biodiversity and Wildlife Conservation in Lower Humla, Nepal* (PI). [Project page](https://www.rufford.org/projects/vidyaman-thapa/empowering-local-people-biodiversity-wildlife-conservation-lower-humla-district-nepal/)
+
+**2020** · WWF Nepal / Hariyo Ban Research Grant: *Ecological and Temporal Assessment of Himalayan Rangelands, Upper Mustang*
+
+**2018–2026** · IDEA WILD equipment support for several research projects
+:::
+
+## Awards and honors
+
+::: pub-list
+**2026** · Winner, Student Poster Competition, 38th Annual Louisiana Remote Sensing and GIS Workshop
+
+**2026** · Travel Grant, 53rd Southeastern Population Ecology and Evolutionary Genetics (SEPEEG) Meeting
+
+**2024–present** · Graduate School Impact Award, LSU New Orleans
+
+**2024** · Shortlisted for the Fulbright Foreign Student Program, Fulbright Commission Nepal
+
+**2022** · Winner, International Mountain Day Photo Contest, "Women Move Mountains", FAO Mountain Partnership. [Announcement](https://www.fao.org/mountain-partnership/news/news-detail/en/c/1628416/)
+:::
+
+<br>
+
+:::

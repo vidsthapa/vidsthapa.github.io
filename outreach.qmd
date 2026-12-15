@@ -1,0 +1,81 @@
+---
+pagetitle: "Outreach | Vidyaman Thapa"
+---
+
+::: {.content-wrap .column-page}
+
+# Outreach
+
+Conservation works best when people can see and share it. I use film, photography, radio and community events to bring research back to the people who live with wildlife.
+
+## Films
+
+::: video-grid
+::: {}
+<iframe src="https://www.youtube.com/embed/nPtoX2CRpUk" title="The Story of Humla: Nature, Culture, and Conservation" allowfullscreen loading="lazy"></iframe>
+
+**The Story of Humla: Nature, Culture, and Conservation** (2025). Director. A documentary on Humla's landscapes, wildlife, culture and community-based conservation, made with support from The Rufford Foundation.
+:::
+
+::: {}
+<iframe src="https://www.youtube.com/embed/9Y8qTtNMYGE" title="Namkha Rural Municipality, Humla" allowfullscreen loading="lazy"></iframe>
+
+**Namkha Rural Municipality, Humla** (2023). Helped write the script.
+:::
+
+::: {}
+<iframe src="https://www.youtube.com/embed/79tv-VMUE7g" title="Celebrating World Environment Day 2022 in Humla" allowfullscreen loading="lazy"></iframe>
+
+**Celebrating World Environment Day 2022 in Humla**. Narrator, for Project UKALI.
+:::
+:::
+
+## Media coverage
+
+::: pub-list
+**2025** · Mongabay: [In Nepal, northernmost sighting of Eurasian otter raises hope, concerns](https://news.mongabay.com/2025/06/in-nepal-northernmost-sighting-of-eurasian-otter-raises-hope-concerns/). Coverage of our research.
+
+**2023** · BBC Nepali: interviewed for an article on traditional pit grain storage in Nepal. [Read (in Nepali)](https://www.bbc.com/nepali/articles/c0k4pgvzn9lo)
+
+**2023** · Featured by Con Garra – Conservación de Felinos Nativos. [Post](https://www.instagram.com/p/CvxwNBKuqvu/)
+
+**2023** · Partner Spotlight, Rusty-spotted Cat Working Group. [Post](https://www.instagram.com/p/CvITcrUKo9D/)
+
+**2022** · Radio interview on biodiversity and wildlife conservation, World Environment Day, Karnali FM Humla.
+
+**2021** · Coordinated the *Cats of the Wild Talk* podcast episode on the rusty-spotted cat. [Listen](https://www.wildmissions.com/catsofthewild-episode/bardia-discovery/r/recxKpVjsvzIJ4ObH)
+:::
+
+## Community engagement
+
+::: pub-list
+**2023** · Helped create conservation dramas performed by school eco-clubs in Humla, with Project UKALI.
+
+**2022** · Facilitator, *Biodiversity Conservation in Community Forests: Opportunities and Challenges in Humla*, with the Division Forest Office, Humla.
+
+**2018** · Coordinator, 9th International Snow Leopard Day, Pokhara.
+
+**2017** · Coordinator, National Wildlife Week, Institute of Forestry, Pokhara, with NTNC–Annapurna Conservation Area Project.
+:::
+
+## Service and mentoring
+
+::: pub-list
+**2026** · Peer reviewer for *Journal for Nature Conservation* and *Rangeland Ecology & Management*.
+
+**2025** · STEM Scholar mentor, University of New Orleans.
+
+**2024** · Judge, Innovate UNO 2024, University of New Orleans.
+
+**2023** · Panelist, *Updating the IUCN Red List of Mammal Species of Nepal*, Chitwan National Park.
+
+**2022–present** · Mentoring early-career conservationists and forestry students in Nepal.
+:::
+
+## Photography
+
+My photograph from Sarkegad, Humla, won the **International Mountain Day Photo Contest 2022** ("Women Move Mountains"), organized by the FAO Mountain Partnership.
+
+<br>
+
+:::

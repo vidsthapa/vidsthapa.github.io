@@ -1,0 +1,49 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Vidyaman Thapa"
+  description: "Conservation biologist studying urban wildlife in New Orleans and people and wildlife in the Nepal Himalaya."
+  site-url: "https://vidsthapa.github.io"
+  favicon: images/profile.jpg
+  navbar:
+    title: "Vidyaman Thapa"
+    right:
+      - text: "Home"
+        href: index.qmd
+      - text: "Research"
+        menu:
+          - text: "Research topics"
+            href: research.qmd
+          - text: "Where I work"
+            href: where-i-work.qmd
+      - text: "Publications"
+        href: publications.qmd
+      - text: "Outreach"
+        href: outreach.qmd
+  page-footer:
+    left: "© 2026 Vidyaman Thapa"
+    right:
+      - icon: envelope
+        href: mailto:vthapa1@lsuneworleans.edu
+        aria-label: Email
+      - icon: mortarboard
+        href: https://scholar.google.com/citations?user=wiKU75cAAAAJ&hl=en
+        aria-label: Google Scholar
+      - icon: linkedin
+        href: https://www.linkedin.com/in/vidsthapa/
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/vidsthapa
+        aria-label: GitHub
+      - icon: youtube
+        href: https://www.youtube.com/@vidsthapa
+        aria-label: YouTube
+
+format:
+  html:
+    theme: [darkly, custom.scss]
+    toc: false
+    page-layout: full
+    title-block-banner: false
